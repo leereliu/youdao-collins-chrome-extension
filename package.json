@@ -2,6 +2,7 @@
   "name": "youdao-collins-chrome-extension",
   "displayName": "划词翻译(柯林斯词典)+扇贝生词本",
   "version": "2.1.1",
+  "packageManager": "pnpm@9.15.9",
   "pnpm": {
     "onlyBuiltDependencies": [
       "@parcel/watcher",
