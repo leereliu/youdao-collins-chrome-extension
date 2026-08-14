@@ -1,0 +1,10 @@
+{
+  "name": "youdao-collins-chrome-extension",
+  "install": "corepack enable && pnpm install --frozen-lockfile",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "corepack enable && pnpm dev"
+    }
+  ]
+}
